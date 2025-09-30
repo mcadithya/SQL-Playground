@@ -32,9 +32,9 @@ SELECT * FROM students_details;
 
 -- Create a view named "Kozhicode students" that selects only students 
 -- whose city is 'kozhikode'
--- ⚠ Currently you wrote city = ' kozhikode' (with a leading space),
---    which will NOT match the default value 'kozhikode'.
---    Correct form: city = 'kozhikode'
+-- Currently you wrote city = ' kozhikode' (with a leading space),
+-- which will NOT match the default value 'kozhikode'.
+-- Correct form: city = 'kozhikode'
 CREATE VIEW `Kozhicode students` AS SELECT id,name,age FROM students_details WHERE city = ' kozhikode' ;
 
 

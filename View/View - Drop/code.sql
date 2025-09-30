@@ -50,5 +50,6 @@ SELECT * FROM `Kozhicode students`;
 
 
 
+
 -- Permanently delete the "students" database and all its tables/data
 DROP DATABASE students;

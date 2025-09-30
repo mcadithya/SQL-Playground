@@ -31,7 +31,7 @@ SELECT * FROM students_details;
 
 
 -- Create a view named "Kozhicode students" that selects only students 
--- whose city is 'kozhikode' (⚠ note: there should be no leading space in the string)
+-- whose city is 'kozhikode' (ote: there should be no leading space in the string)
 CREATE VIEW `Kozhicode students` AS SELECT id,name,age FROM students_details WHERE city = ' kozhikode' ;
 
 
